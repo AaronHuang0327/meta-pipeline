@@ -31,6 +31,10 @@
 | 08 | GRADE | 證據等級與 Summary of Findings 表 | 降級理由是否合理 | `grade_sof.csv` |
 | 09 | 稿件 | PRISMA 流程圖與 checklist、Methods/Results 初稿 | Discussion 的臨床觀點由你寫 | `manuscript.md`, `prisma_flow.svg` |
 
+## 無痛版給學弟妹
+
+`tools/screening_app/` 是篩選 App：審查者打開連結、選名字、按按鈕，不碰終端機與 CSV。擷取與偏倚評讀用 Google Sheets 由 Claude 填草稿、人核對。通訊作者只跟 Claude 對話，蓋章由 Claude 代跑、記你的名字。詳見 `tools/screening_app/README.md`。
+
 ## 快速開始
 
 ```bash
@@ -68,7 +72,7 @@ https://aaronhuang0327.github.io/meta-pipeline/
 
 ## 需要的工具
 
-* Python 3.9+（`pip install pandas requests`）
+* Python 3.9+，建議用虛擬環境避免套件版本衝突：`python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt`
 * R 4.x 加 `meta`、`metafor`（第 7 站標準版；沒有 R 可先用 `meta_analysis.py` 備用版）
 * Claude（claude.ai 或 Claude Code）：負責 01、02 語法、03 篩選、05 擷取、06 評讀、09 寫作的「草稿」工作，依各站 README 的提示詞操作
 
